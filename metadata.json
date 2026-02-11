@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Corex Transport Group",
+  "description": "Next-gen industrial logistics solutions for Rajasthan, launching in 2026. Built with high-performance tech for a mobile-first India.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
